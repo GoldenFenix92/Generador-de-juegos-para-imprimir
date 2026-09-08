@@ -4,6 +4,7 @@ export type WordSearchMode = "online" | "print";
 export type GenerationMode = "random" | "themed" | "custom";
 
 export const THEMES = [
+  { id: "general", label: "General" },
   { id: "naturaleza", label: "Naturaleza" },
   { id: "autos", label: "Autos" },
   { id: "valores", label: "Valores" },
@@ -16,6 +17,14 @@ export const THEMES = [
   { id: "viajes", label: "Viajes" },
   { id: "casa", label: "Casa" },
   { id: "ropa", label: "Ropa" },
+  { id: "espacio", label: "Espacio y Astronomia" },
+  { id: "tecnologia", label: "Tecnologia e Informatica" },
+  { id: "historia", label: "Historia y Mitologia" },
+  { id: "geografia", label: "Geografia y Paises" },
+  { id: "fantasia", label: "Fantasia y Cuentos" },
+  { id: "escuela", label: "Escuela y Educacion" },
+  { id: "cuerpo_humano", label: "Cuerpo Humano y Salud" },
+  { id: "arte_cine", label: "Arte, Cine y Teatro" },
 ] as const;
 
 export type ThemeId = (typeof THEMES)[number]["id"];

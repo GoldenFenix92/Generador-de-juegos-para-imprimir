@@ -5,7 +5,10 @@ export type ThemeId = string;
 export const CROSSWORD_THEMES = [
   { id: "general", label: "General" },
   { id: "naturaleza", label: "Naturaleza" },
+  { id: "autos", label: "Autos" },
+  { id: "valores", label: "Valores" },
   { id: "animales", label: "Animales" },
+  { id: "colores", label: "Colores" },
   { id: "comida", label: "Comida" },
   { id: "deportes", label: "Deportes" },
   { id: "profesiones", label: "Profesiones" },
@@ -13,9 +16,14 @@ export const CROSSWORD_THEMES = [
   { id: "viajes", label: "Viajes" },
   { id: "casa", label: "Casa" },
   { id: "ropa", label: "Ropa" },
-  { id: "colores", label: "Colores" },
-  { id: "valores", label: "Valores" },
-  { id: "autos", label: "Autos" },
+  { id: "espacio", label: "Espacio y Astronomia" },
+  { id: "tecnologia", label: "Tecnologia e Informatica" },
+  { id: "historia", label: "Historia y Mitologia" },
+  { id: "geografia", label: "Geografia y Paises" },
+  { id: "fantasia", label: "Fantasia y Cuentos" },
+  { id: "escuela", label: "Escuela y Educacion" },
+  { id: "cuerpo_humano", label: "Cuerpo Humano y Salud" },
+  { id: "arte_cine", label: "Arte, Cine y Teatro" },
 ] as const;
 
 export interface CrosswordConfig {
