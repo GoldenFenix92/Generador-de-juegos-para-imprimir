@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "skills": {
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "commit": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "computedHash": "pending"
+    },
+    "webapp-testing": {
+      "source": "anthropics/skills",
+      "commit": "5ffb7dc66b9fd4c25c3e400a4c00da99a349b714",
+      "sourceType": "github",
+      "skillPath": "skills/webapp-testing/SKILL.md",
+      "computedHash": "pending"
+    },
+    "pdf": {
+      "source": "anthropics/skills",
+      "commit": "ff7f37394819e5fa311324f953e3c0053a12309d",
+      "sourceType": "github",
+      "skillPath": "skills/pdf/SKILL.md",
+      "computedHash": "pending"
+    },
+    "web-artifacts-builder": {
+      "source": "anthropics/skills",
+      "commit": "821b94f16c123d5f12e4e72eda9f7a162e2698f6",
+      "sourceType": "github",
+      "skillPath": "skills/web-artifacts-builder/SKILL.md",
+      "computedHash": "pending"
+    },
+    "brand-guidelines": {
+      "source": "anthropics/skills",
+      "commit": "1dc8bd3584b80568edae7da16382363e24ecf0f0",
+      "sourceType": "github",
+      "skillPath": "skills/brand-guidelines/SKILL.md",
+      "computedHash": "pending"
+    }
+  }
+}
