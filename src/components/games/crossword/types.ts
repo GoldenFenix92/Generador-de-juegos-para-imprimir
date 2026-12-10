@@ -24,6 +24,11 @@ export const CROSSWORD_THEMES = [
   { id: "escuela", label: "Escuela y Educacion" },
   { id: "cuerpo_humano", label: "Cuerpo Humano y Salud" },
   { id: "arte_cine", label: "Arte, Cine y Teatro" },
+  { id: "musica_vivas", label: "Musica Viva" },
+  { id: "programacion", label: "Programacion" },
+  { id: "historia_mundial", label: "Historia Mundial" },
+  { id: "animales_exoticos", label: "Animales Exoticos" },
+  { id: "frutas_tropicales", label: "Frutas Tropicales" },
 ] as const;
 
 export interface CrosswordConfig {
