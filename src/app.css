@@ -12,6 +12,7 @@
   --color-error: #EF4444;
   --color-success-hover: #34D399;
   --color-error-hover: #F87171;
+  --color-grid-border: #6B7280;
   --font-heading: Montserrat, system-ui, sans-serif;
   --font-body: Montserrat, system-ui, sans-serif;
 }
@@ -201,15 +202,29 @@ body {
   transition: background 0.4s ease, color 0.3s ease;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-heading);
-  font-weight: 600;
-  letter-spacing: -0.02em;
+/* Enhanced Responsive Breakpoints */
+@media (min-width: 480px) {
+  .sm\:max-w-prev {
+    max-width: calc(100% - 32px);
+  }
 }
 
-::selection {
-  background: var(--accent-glow);
-  color: var(--text-primary);
+@media (min-width: 640px) {
+  .sm\:grid-cols-prev {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .md\:grid-cols-prev {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-prev {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 @media print {

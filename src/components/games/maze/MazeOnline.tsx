@@ -183,7 +183,7 @@ export default function MazeOnline({ data, onComplete }: MazeOnlineProps) {
           style={{
             gridTemplateColumns: `repeat(${wallCols}, ${cellPx}px)`,
             justifyContent: "center",
-            backgroundColor: "#9CA3AF",
+            backgroundColor: "var(--color-grid-border)",
           }}
         >
           {walls.map((row, r) =>

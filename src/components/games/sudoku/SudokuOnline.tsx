@@ -169,7 +169,7 @@ export default function SudokuOnline({ data, onComplete }: SudokuOnlineProps) {
           style={{
             gridTemplateColumns: `repeat(${size}, ${cellPx}px)`,
             justifyContent: "center",
-            backgroundColor: "#9CA3AF",
+            backgroundColor: "var(--color-grid-border)",
           }}
         >
           {grid.map((row, r) =>
@@ -189,12 +189,12 @@ export default function SudokuOnline({ data, onComplete }: SudokuOnlineProps) {
                     ...cellStyle,
                     color: isConflict ? "#DC2626" : isInitial ? "var(--text-primary)" : "var(--accent)",
                     backgroundColor: isSelected
-                      ? "var(--accent-light)"
+                      ? "rgba(167, 139, 250, 0.4)"
                       : isConflict
                         ? "#FEE2E2"
                         : "var(--card-bg)",
-                    borderRight: borderRight ? "2px solid var(--text-primary)" : "0.5px solid var(--card-border)",
-                    borderBottom: borderBottom ? "2px solid var(--text-primary)" : "0.5px solid var(--card-border)",
+                    borderRight: borderRight ? "2px solid var(--color-grid-border)" : "0.5px solid var(--card-border)",
+                    borderBottom: borderBottom ? "2px solid var(--color-grid-border)" : "0.5px solid var(--card-border)",
                     outline: isSelected ? "2px solid var(--accent)" : undefined,
                     outlineOffset: -1,
                   }}

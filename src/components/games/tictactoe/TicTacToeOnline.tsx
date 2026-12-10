@@ -468,7 +468,7 @@ export default function TicTacToeOnline({ config, onComplete }: TicTacToeOnlineP
           style={{
             gridTemplateColumns: `repeat(${gridSize}, ${cellPx}px)`,
             justifyContent: "center",
-            backgroundColor: "#9CA3AF",
+            backgroundColor: "var(--color-grid-border)",
           }}
         >
           {board.map((row, r) =>
@@ -485,11 +485,12 @@ export default function TicTacToeOnline({ config, onComplete }: TicTacToeOnlineP
                     width: cellPx,
                     height: cellPx,
                     fontSize: cellPx * 0.5,
-                    color: cell === "X" ? "var(--accent)" : cell === "O" ? "#EC4899" : "var(--text-primary)",
-                    backgroundColor: isWinCell ? "rgba(45,212,191,0.3)" : "var(--card-bg)",
+                    color: cell === "X" ? "var(--accent)" : cell === "O" ? "var(--color-error)" : "var(--text-muted)",
+                    borderColor: "var(--color-grid-border)",
+                    backgroundColor: isWinCell ? "rgba(45, 212, 191, 0.3)" : "var(--card-bg)",
                     cursor: isEmpty && !gameOver && !isAiTurn ? "pointer" : "default",
                   }}
-                  className="flex items-center justify-center font-bold select-none transition-colors hover:bg-white/20"
+                  className="flex items-center justify-center font-bold select-none transition-colors hover:bg-white/20 border"
                 >
                   {cell ?? ""}
                 </div>

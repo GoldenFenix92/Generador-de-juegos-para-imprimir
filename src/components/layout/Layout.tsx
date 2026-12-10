@@ -145,7 +145,7 @@ function Navbar() {
       }}
     >
       <nav className="mx-auto flex max-w-5xl items-center justify-between px-4 sm:px-6 py-2">
-        <Link to="/" className="text-base font-bold shrink-0" style={{ fontFamily: "var(--font-heading)", color: "var(--text-primary)" }}>
+        <Link to="/" className="text-base sm:text-lg font-bold shrink-0" style={{ fontFamily: "var(--font-heading)", color: "var(--text-primary)" }}>
           Generador de Juegos
         </Link>
 
@@ -159,7 +159,7 @@ function Navbar() {
               <li key={item.to}>
                 <Link
                   to={item.to}
-                  className="relative w-[42px] h-[42px] lg:w-[46px] lg:h-[46px] rounded-full flex items-center justify-center transition-all duration-500 hover:w-[100px] lg:hover:w-[120px] group cursor-pointer no-underline"
+                  className="relative w-[42px] h-[42px] sm:w-[46px] sm:h-[46px] rounded-full flex items-center justify-center transition-all duration-500 hover:w-[100px] sm:hover:w-[120px] group cursor-pointer no-underline"
                   style={{
                     background: isActive
                       ? `linear-gradient(135deg, ${gFrom}, ${gTo})`
@@ -191,7 +191,7 @@ function Navbar() {
                   </span>
 
                   <span
-                    className="absolute text-white uppercase tracking-wide text-[10px] lg:text-[11px] font-semibold transition-all duration-500 scale-0 group-hover:scale-100 delay-100 whitespace-nowrap"
+                    className="absolute text-white uppercase tracking-wide text-[10px] sm:text-[11px] font-semibold transition-all duration-500 scale-0 group-hover:scale-100 delay-100 whitespace-nowrap"
                     style={{ zIndex: 10 }}
                   >
                     {item.label}
@@ -226,11 +226,12 @@ function Navbar() {
 
       {menuOpen && (
         <div
-          className="sm:hidden border-t px-4 py-3 pb-4 space-y-2"
+          className="sm:hidden absolute top-full left-4 right-4 mx-auto w-[calc(100%-32px)] max-w-sm border-t px-4 py-3 pb-4 space-y-2"
           style={{
             background: "var(--card-bg)",
             backdropFilter: "blur(24px)",
             borderColor: "var(--card-border)",
+            boxShadow: "0 4px 20px rgba(0,0,0,0.1)",
           }}
         >
           {navItems.map((item) => {
