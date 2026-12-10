@@ -9,6 +9,8 @@ Este archivo resume las reglas obligatorias que deben seguir todos los agentes d
 | **Auditoría de calidad post-cambio** | `.agents/rules/post-change-quality-audit.md` | Después de cualquier cambio de código, es obligatorio pasar `npm test` y `npm run build` con 0 errores antes de declarar la tarea terminada o hacer commit. |
 | **Guías de UI** | `.agents/rules/ui-guidelines.md` | Principio de integración sobre fragmentación para nuevos juegos/componentes. Sistema de diseño y estructura de carpetas. |
 | **Auditoría de versionado (SemVer)** | `.agents/rules/version-audit.md` | `package.json` es la fuente única de verdad. Reglas de incremento MAJOR/MINOR/PATCH y checklist antes de releases. |
+| **Prevención de bucles infinitos** | `.agents/rules/infinite-loop-prevention.md` | Verificar que todos los bucles, recursión y operaciones async tengan condiciones de parada claras y seguras. |
+| **Delegación a subagentes** | `.agents/rules/subagent-delegation.md` | Reglas para delegar tareas complejas, largas o especializadas a subagentes dedicados. |
 
 ## Tecnologías del Proyecto
 
