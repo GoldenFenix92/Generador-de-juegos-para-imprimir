@@ -338,7 +338,7 @@ export function OnlineGrid({ data, onComplete }: { data: CrosswordOutput; onComp
           style={{
             gridTemplateColumns: `repeat(${size}, ${cellPx}px)`,
             justifyContent: "center",
-            backgroundColor: "#9CA3AF",
+            backgroundColor: "var(--card-border)",
           }}
         >
           {Array.from({ length: size }, (_, r) =>
@@ -353,13 +353,13 @@ export function OnlineGrid({ data, onComplete }: { data: CrosswordOutput; onComp
 
               let bg = "var(--card-bg)";
               if (isBlock) bg = "#111827";
-              else if (isLocked) bg = "rgba(34,197,94,0.2)";
-              else if (isSelected) bg = "rgba(99,102,241,0.4)";
+              else if (isLocked) bg = "rgba(16, 185, 129, 0.25)";
+              else if (isSelected) bg = "rgba(167, 139, 250, 0.4)";
 
               let textColor = "transparent";
-              if (isLocked) textColor = "rgb(34,197,94)";
+              if (isLocked) textColor = "rgb(34, 197, 94)";
               else if (isCorrect) textColor = "var(--accent)";
-              else if (isIncorrect) textColor = "#ef4444";
+              else if (isIncorrect) textColor = "var(--color-error)";
               else if (letter) textColor = "var(--text-primary)";
 
               return (
@@ -507,7 +507,7 @@ export default function Crossword({ data }: { data: CrosswordOutput }) {
           style={{
             gridTemplateColumns: `repeat(${size}, ${cellPx}px)`,
             justifyContent: "center",
-            backgroundColor: "#9CA3AF",
+            backgroundColor: "var(--card-border)",
           }}
         >
           {Array.from({ length: size }, (_, r) =>

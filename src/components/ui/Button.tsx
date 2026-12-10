@@ -26,13 +26,13 @@ const variantStyle: Record<string, React.CSSProperties> = {
     color: "var(--text-primary)",
   },
   tertiary: {
-    background: "rgba(255,255,255,0.03)",
+    background: "rgba(255,255,255,0.08)",
     borderColor: "var(--select-border)",
-    color: "var(--text-muted)",
+    color: "var(--text-primary)",
   },
   danger: {
-    background: "linear-gradient(135deg, #B91C1C, #991B1B)",
-    boxShadow: "0 4px 16px rgba(185,28,28,0.35)",
+    background: "linear-gradient(135deg, var(--color-error), var(--color-error-hover))",
+    boxShadow: "0 4px 16px rgba(239, 68, 68, 0.35)",
   },
 };
 
